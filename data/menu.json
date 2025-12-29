@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dd-001",
+    "name": "Smash Burger",
+    "category": "Burgers",
+    "price": 9.49,
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "dd-002",
+    "name": "Pepperoni Pizza",
+    "category": "Pizzas",
+    "price": 11.99,
+    "image": "https://images.unsplash.com/photo-1548365328-9f547f7a42f8?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "dd-003",
+    "name": "Crispy Fries",
+    "category": "Sides",
+    "price": 3.49,
+    "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "dd-004",
+    "name": "Chicken Tenders",
+    "category": "Sides",
+    "price": 6.99,
+    "image": "https://images.unsplash.com/photo-1604908176997-125f25cc500f?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "dd-005",
+    "name": "Iced Cola",
+    "category": "Drinks",
+    "price": 1.99,
+    "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "dd-006",
+    "name": "Chocolate Brownie",
+    "category": "Desserts",
+    "price": 4.49,
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1200&q=80"
+  }
+]
